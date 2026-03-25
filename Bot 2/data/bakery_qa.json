@@ -1,0 +1,662 @@
+[
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 1\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 1)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n1)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 1)"
+  },
+  {
+    "input": "How can I place an order using the chatbot?",
+    "output": "You can order directly through this chatbot by selecting cake type and confirming details.",
+    "context": "knowledge base section 1)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 1)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 1)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 1)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 1.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 1)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 1)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 1)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 1)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 2\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 2)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n2)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 2)"
+  },
+  {
+    "input": "How can I place an order using the chatbot?",
+    "output": "You can order directly through this chatbot by selecting cake type and confirming details.",
+    "context": "knowledge base section 2)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 2)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 2)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 2)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 2.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 2)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 2)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 2)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 2)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 3\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 3)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n3)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 3)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 3)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 3)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 3)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 3)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 3.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 3)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 3)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 3)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 3)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 4\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 4)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n4)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 4)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 4)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 4)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 4)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 4)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 4.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 4)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 4)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 4)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 4)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 5\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 5)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n5)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 5)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 5)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 5)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 5)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 5)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 5.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 5)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 5)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 5)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 5)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 6\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 6)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n6)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 6)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 6)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 6)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 6)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 6)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 6.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 6)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 6)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 6)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 6)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 7\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 7)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n7)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 7)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 7)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 7)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 7)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 7)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 7.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 7)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 7)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 7)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 7)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 8\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 8)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n8)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 8)"
+  },
+  {
+    "input": "How can I place an order for a custom cake using the chatbot's knowledge base?",
+    "output": "You can place an order directly through this chatbot by selecting the cake type and confirming your details.",
+    "context": "knowledge base section 8)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 8)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 8)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 8)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 8.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 8)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 8)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 8)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 8)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 9\n \nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 9)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What are some common ingredients used in eggless cakes?",
+    "output": "Some common ingredients used in eggless cakes include eggs, sugar, butter, flour, baking powder, and vanilla extract.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n9)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 9)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 9)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 9)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 9)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 9)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery. They also handle payments through a chatbot knowledge base section 9.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 9)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section 9)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "Q: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 9)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 9)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 10\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 10)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n10)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 10)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through this chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 10)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 10)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 10)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 10)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 10)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n10)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "10)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 10)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 10)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 11\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 11)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n11)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 11)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through this chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 11)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 11)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 11)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 11)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 11)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n11)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "11)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 11)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 11)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 12\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 12)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n12)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 12)"
+  },
+  {
+    "input": "How can I place an order for a custom cake using the chatbot's knowledge base?",
+    "output": "You can place an order directly through this chatbot by selecting the cake type and confirming your details.",
+    "context": "knowledge base section 12)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 12)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 12)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 12)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 12)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n12)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "12)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 12)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 12)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 13\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 13)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n13)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 13)"
+  },
+  {
+    "input": "How can I place an order for a custom cake using the chatbot's knowledge base?",
+    "output": "You can place an order directly through this chatbot by selecting the cake type and confirming your details.",
+    "context": "knowledge base section 13)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 13)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 13)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 13)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 13)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n13)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "13)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 13)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 13)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 14\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 14)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n14)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 14)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 14)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 14)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 14)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 14)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 14)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n14)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "14)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 14)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 14)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 15\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 15)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n15)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 15)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 15)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 15)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 15)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 15)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 15)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n15)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "15)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 15)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 15)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 16\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 16)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n16)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 16)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 16)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 16)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 16)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 16)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 16)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n16)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "16)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 16)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 16)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 17\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 17)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n17)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 17)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 17)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 17)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 17)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 17)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 17)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n17)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "17)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 17)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 17)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 18\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 18)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n18)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 18)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 18)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 18)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 18)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 18)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 18)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n18)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "18)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 18)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 18)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 19\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 19)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from £500 to £500 per 500 grams.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n19)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 19)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 19)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 19)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 19)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 19)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 19)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n19)"
+  },
+  {
+    "input": "What types of discounts does the store offer?",
+    "output": "The store offers seasonal discounts and combo offers.",
+    "context": "19)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 19)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 19)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 20\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 20)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from £500 to £1000.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n20)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 20)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 20)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 20)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 20)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 20)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 20)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n20)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "20)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 20)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 20)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 21\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 21)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from **■500** to **■5000** for 500g.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n21)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 21)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 21)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 21)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 21)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 21)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 21)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n21)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "21)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 21)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 21)"
+  },
+  {
+    "input": "What types of cakes does the bakery offer?",
+    "output": "The bakery offers a variety of cakes including chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.",
+    "context": "Bakery Chatbot FAQs - Section 22\nQ: What cakes do you offer?\nA: We offer chocolate, vanilla, red velvet, black forest, fruit cakes, and custom designer cakes.\n(Handled via chatbot knowledge base section 22)\nQ: Do you make eggless cakes?"
+  },
+  {
+    "input": "What is the price range for a chocolate cake?",
+    "output": "The price range for a chocolate cake is from £500 to £1000.",
+    "context": "Q: Do you make eggless cakes?\nA: Yes, all our cakes are available in eggless options. (Handled via chatbot knowledge base section\n22)\nQ: What is the price of a chocolate cake?\nA: Prices start from ■500 for 500g and vary based on customization. (Handled via chatbot\nknowledge base section 22)"
+  },
+  {
+    "input": "How can I place an order using the chatbot's customization features?",
+    "output": "You can place an order directly through the chatbot by selecting a cake type and confirming your details.",
+    "context": "knowledge base section 22)\nQ: Can I customize my cake?\nA: Yes, you can customize flavor, design, size, and message. (Handled via chatbot knowledge\nbase section 22)\nQ: How can I place an order?\nA: You can order directly through this chatbot by selecting cake type and confirming details."
+  },
+  {
+    "input": "What payment methods are currently accepted by the chatbot?",
+    "output": "The chatbot currently accepts credit cards and PayPal as payment methods.",
+    "context": "(Handled via chatbot knowledge base section 22)\nQ: Do you offer same-day delivery?\nA: Yes, same-day delivery is available for selected cakes if ordered before 2 PM. (Handled via\nchatbot knowledge base section 22)\nQ: What payment methods are available?"
+  },
+  {
+    "input": "What payment methods does the company offer?",
+    "output": "The company offers UPI, cards, net banking, and cash on delivery as payment methods.",
+    "context": "Q: What payment methods are available?\nA: We accept UPI, cards, net banking, and cash on delivery. (Handled via chatbot knowledge base\nsection 22)\nQ: Do you provide photo cakes?\nA: Yes, we provide photo cakes with edible prints. (Handled via chatbot knowledge base section\n22)"
+  },
+  {
+    "input": "What types of discounts does the company offer?",
+    "output": "The company provides seasonal discounts and combo offers.",
+    "context": "22)\nQ: What sizes are available?\nA: We offer 500g, 1kg, 2kg, and custom sizes. (Handled via chatbot knowledge base section 22)\nQ: Do you have offers or discounts?\nA: Yes, we provide seasonal discounts and combo offers. (Handled via chatbot knowledge base\nsection 22)"
+  }
+]
