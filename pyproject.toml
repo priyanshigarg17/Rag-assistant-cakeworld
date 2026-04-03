@@ -1,0 +1,31 @@
+[project]
+name = "bot-1"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "edge-tts>=7.2.8",
+    "faiss-cpu==1.7.4",
+    "fastapi>=0.135.2",
+    "ffmpeg-python>=0.2.0",
+    "google-generativeai==0.7.2",
+    "groq>=1.1.1",
+    "gtts>=2.5.4",
+    "langchain==0.2.14",
+    "langchain-community>=0.2.12",
+    "numpy==1.26.4",
+    "openai>=2.29.0",
+    "openai-whisper>=20250625",
+    "pydantic>=2.12.5",
+    "pypdf==4.2.0",
+    "python-dotenv>=1.2.2",
+    "rank-bm25==0.2.2",
+    "scikit-learn==1.5.1",
+    "sentence-transformers==2.7.0",
+    "streamlit>=1.55.0",
+    "torch>=2.10.0",
+    "tqdm==4.66.4",
+    "uvicorn[standard]>=0.42.0",
+    "websockets>=16.0",
+]
